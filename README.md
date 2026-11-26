@@ -1,4 +1,4 @@
-# WMO Catalogue of Hazardous Events (CHE) Composer
+# Catalogue of Hazardous Events (CHE) Composer
 
 CHE Composer is an open-source prototype web application designed to support National Meteorological and Hydrological Services (NMHSs) in recording, managing, visualizing and linking hazardous events.
 
